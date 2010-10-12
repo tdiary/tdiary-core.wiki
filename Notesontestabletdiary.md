@@ -18,6 +18,7 @@ rackに載せると夢が広がるんだけど、testable ブランチの目的�
 * 簡単に速度を比較できる仕組みを準備しないとなあ(まずは手動でもいいけど。xibbarさんのcgi.rbのabでの速度比較みたいなやつ)
 
 (TDiary::Requestを導入したら)
+
 * configと各commandに @cgi と request を渡すようにする
 * dispatcher.rb から @cgi を消したい
 * index.rb と update.rb からも @cgi を消したい
