@@ -1,7 +1,7 @@
 [[http://github.com/kdmsnr/tdiary_contrib/raw/master/tdiary_class_diagram/tdiary.png]]
 
 ```c
-/* $dot -Tpng tdiary.dot -o tdiary.dot */
+/* $dot -Tpng tdiary.dot -o tdiary.png */
 digraph tdiary {
   graph [size="13,13",rankdir = BT];
   node [shape = "box"];
