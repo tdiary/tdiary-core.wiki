@@ -29,9 +29,9 @@ rackに載せると夢が広がるんだけど、testable ブランチの目的�
 ## WIP
 
 * [WIP] TDiary::Request (Rack::Requestっぽいもの)を導入する
-** Hikiのrackブランチからパクる
-** TDiary::Application側では簡単そう
-** index.rb と update.rb で(あるいはいdispatcher.rb で?) 、CGI から TDiary::Request への詰め直しが必要な予感(遅くならないか?)
+  * Hikiのrackブランチからパクる
+  * TDiary::Application側では簡単そう
+  * index.rb と update.rb で(あるいはいdispatcher.rb で?) 、CGI から TDiary::Request への詰め直しが必要な予感(遅くならないか?)
 
 ## DONE
 
