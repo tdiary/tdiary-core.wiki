@@ -1,7 +1,7 @@
 # testable ブランチの作業のメモ
 
 # tDiaryとcgiとrackについて
-* rack_legacy は、cgi をそのままRackで実行するためのライブラリ
+* rack-legacy は、cgi をそのままRackで実行するためのライブラリ
 * rack の cgi mount は、rack アプリを cgi上で動かすためのハンドラ
 
 tdiary のtestableブランチは、現状そのいずれでもない。rackアプリにはなってないし、cgi をそのままrackに載せたいというわけでもない。
