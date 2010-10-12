@@ -43,7 +43,7 @@ rackに載せると夢が広がるんだけど、testable ブランチの目的�
 
 * rake spec は rack な環境を想定して走っているので、cgi 環境での動作は確認できないので注意(初歩的なミスぐらいは検出できるよ)
 * standalone_cgi は webrick の cgi handler をつかって index.rb と update.rb をマウントしてるけど、基本的な動作確認ぐらいかなあ
-** Apache の cgi と動作が同じが確証をもてない……。fcgi についても同様。
+  * Apache の cgi と動作が同じが確証をもてない……。fcgi についても同様。
 
 ### テスト書いてないぞ!
 
