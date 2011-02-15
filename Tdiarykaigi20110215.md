@@ -44,8 +44,9 @@
   * 複数人体制にしたい
   * 求む立候補
 * tDiary-users の管理者募集
+  * 仕事はユーザー掲示板と ML の spam 対応・対策が現状ではほとんどすべて
   * 複数人体制にしたい
-  * 求む立候補
+  * 求む立候補（sourceforge.jp のアカウントを作成して、[tdiary-users 参加申請](http://sourceforge.jp/projects/tdiary-users/memberlist)をしてください。）
 * debian のパッケージメンテナンスについて
   * メンテナのはんばあぐさんが多忙で手をつけられてない
     * やまねさん、安井で引き継いでメンテを行う
