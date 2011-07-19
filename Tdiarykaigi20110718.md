@@ -7,6 +7,8 @@
 <http://www.slideshare.net/machu/rubyjavascript-tdiary-2011>
 ### tDiary開発環境！ VMWarePlayer編 by shino (@freedomcat)
 <http://www.freedomcat.com/pdf/20110718.pdf>
+### これからのtdiary-themeを考えよう by NT (@ntee)
+<http://dl.dropbox.com/u/162123/%21tDiaryKaigi.pdf>
 
 ## 関連リソース
 ### 「The Final RubyKaigi」3日目、そして楽園からの放逐 by @tdtds
