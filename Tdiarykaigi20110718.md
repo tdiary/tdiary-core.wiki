@@ -3,6 +3,8 @@
 (どんどん更新してください)
 
 ## スライド
+### RubyからJavaScriptへ by @machu
+<http://www.slideshare.net/machu/rubyjavascript-tdiary-2011>
 ### tDiary開発環境！ VMWarePlayer編 by shino (@freedomcat)
 <http://www.freedomcat.com/pdf/20110718.pdf>
 
@@ -16,5 +18,6 @@
 ### tDiary会議！ by @freedomcat
 <http://www.freedomcat.com/diary/?date=20110718#p01>
 
-
+### RubyKaigi 2011 3日目 by @machu
+<http://www.machu.jp/diary/20110718.html#p01>
 
