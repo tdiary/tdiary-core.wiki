@@ -3,7 +3,7 @@
 (どんどん更新してください)
 
 ## スライド
-### shino
+### tDiary開発環境！ VMWarePlayer編 by shino (@freedomcat)
 <http://www.freedomcat.com/pdf/20110718.pdf>
 
 ## 関連リソース
