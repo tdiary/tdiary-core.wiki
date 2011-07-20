@@ -6,7 +6,7 @@
 ### RubyからJavaScriptへ by @machu
 <http://www.slideshare.net/machu/rubyjavascript-tdiary-2011>
 ### tDiary開発環境！ VMWarePlayer編 by shino (@freedomcat)
-<http://www.freedomcat.com/pdf/20110718.pdf>
+<http://www.slideshare.net/freedomcat/talk-8636304>
 ### これからのtdiary-themeを考えよう by NT (@ntee)
 <http://dl.dropbox.com/u/162123/%21tDiaryKaigi.pdf>
 
