@@ -1,7 +1,9 @@
 Welcome to the tdiary-core wiki!
 
 # リリースノート
-
+* [[3.1.0-release-note]]
+* [[3.1.1-release-note]]
+* [[3.1.2-release-note]]
 
 # メモ
 * [[TDiaryKaigi20110215]] ... tDiary開発者会議 2011.02.15 at Cookpad
