@@ -1,6 +1,7 @@
 Welcome to the tdiary-core wiki!
 
 # リリースノート
+* [[3.1.4-release-note]]
 * [[3.1.3-release-note]]
 * [[3.1.2-release-note]]
 * [[3.1.1-release-note]]
