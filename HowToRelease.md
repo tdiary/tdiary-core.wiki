@@ -16,6 +16,8 @@
 1. リリースツール (tDiary.org上のgitliteで管理) のRakefileを使ってパッケージを作成する
 2. tar.gzファイルをtDiary.orgの/var/www/tdiary.org/htdocs/downloadにコピー
 
+* TODO: リリースツールの管理について要議論
+
 ## Web上での公開、アナウンス
 1. tDiary.orgの[Download](http://www.tdiary.org/20021112.html)のパッケージ情報を更新
 2. tDiary.orgのサイドバー(フッタに記述)のパッケージ情報を更新
