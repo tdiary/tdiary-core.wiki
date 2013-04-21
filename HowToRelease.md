@@ -5,7 +5,7 @@
 ## リリース前準備
 1. リリースは1、4、7、10月の29日(年4回)。リリース予定日の2週間前あたりからリリース準備開始
 2. GitHubのマイルストーン「L.M.N」を確認、すべてのIssueがCloseされている/できることを確認する。間に合わないIssueは次のマイルストーンに延伸
-3. GitHubのWikiに「L.M.N-release-note」の形式でリリースノートを作成する。元ネタはChangeLogとgit log。admin陣のレビューでFix
+3. GitHubのWikiに「L.M.N release note」の形式でリリースノートを作成する。元ネタはChangeLogとgit log。admin陣のレビューでFix
 
 ## リリースバージョンのコミット (当日)
 1. core/tdiary.rbの定数TDIARY_VERSIONを「L.M.N」に修正、コミット
