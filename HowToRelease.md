@@ -8,7 +8,7 @@
 3. GitHubのWikiに「L.M.N release note」の形式でリリースノートを作成する。元ネタはChangeLogとgit log。admin陣のレビューでFix
 
 ## リリースバージョンのコミット (当日)
-1. core/tdiary.rbの定数TDIARY_VERSIONを「L.M.N」に修正、コミット
+1. core/tdiary/version.rbの定数TDIARY_VERSIONを「L.M.N」に修正、コミット
 2. core、theme、blogkit、contribそれぞれにtag「L.M.N」を打つ
 3. GitHubにpush
 
