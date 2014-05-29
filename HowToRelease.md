@@ -9,8 +9,9 @@
 
 ## リリースバージョンのコミット (当日)
 1. core/tdiary/version.rbの定数TDiary::VERSIONを「L.M.N」に修正、コミット
-2. core、theme、blogkit、contribそれぞれにtag「L.M.N」を打つ
-3. GitHubにpush
+2. contrib/lib/tdiary/contrib/version.rbのTDiary::Contrib::VERSIONを「L.M.N」に修正、コミット
+3. core、theme、blogkit、contribそれぞれにtag「L.M.N」を打つ
+4. GitHubにpush
 
 ## パッケージの作成
 1. rake release を実行してパッケージを作成する
