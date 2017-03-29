@@ -2,7 +2,7 @@ Welcome to the tdiary-core wiki!
 
 # リリースノート
 
-* [[5.0.4-release-note]]
+* 5.0.4以降は[releases](https://github.com/tdiary/tdiary-core/releases)へ統合
 * [[5.0.3-release-note]]
 * [[5.0.2-release-note]]
 * [[5.0.1-release-note]]
